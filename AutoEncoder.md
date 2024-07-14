@@ -2,7 +2,8 @@ AutoEncoder is a concrete type, of abstract type SparseEncoder
 has fields Encoder and Decoder, both of which are callable.
 
 for any autoencoder M, the following functions must be defined.
-```function encode(M::Autoencoder,x)
+```julia
+function encode(M::Autoencoder,x)
     return M.encoder(x)
 end
 
