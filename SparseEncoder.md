@@ -8,10 +8,6 @@ presumably it should also be sparse. ~~like, morally speaking. nothing in the co
 
 $$
 \mathrm{SparseEncoder} := \forall A:\mathrm{Type},B:\mathrm{Type},m:\mathbb{N},d:\mathbb{N} . A^m \to A^m
-
-\mathrm{encode} := \mathrm{SparseEncoder}(A,B,m,d) \to A^m \to B^d
-
-\mathrm{decode} := \mathrm{SparseEncoder}(A,B,m,d) \to B^d \to A^m
 $$
 
 ***
