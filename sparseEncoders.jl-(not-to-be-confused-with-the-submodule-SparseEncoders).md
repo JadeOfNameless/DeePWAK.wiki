@@ -19,9 +19,11 @@ contains:
 - - exports structs: [[SparseEncoder]], [[AutoEncoder]], [[SAE]], [[SparseClassifier]], [[PSAE]], ~~[[SparseDict]]~~
 - - exports funs: [[encode]], [[decode]], [[diffuse]], [[cluster]], [[centroid]], [[partition]], [[encodepred]]
 - DistEncoders
-- - imports:
-- - exports structs
+- - imports: Flux, CUDA, CuDistances, SparseEncoders
+- - exports structs: [[SparseEncoder]], [[AutoEncoder]], [[SAE]], [[DistEnc]]
+- - exports funs: [[euclidean]], [[inveucl]], [[cossim]], [[sindiff]],[[maskI]],[[invsum]],[[zerodiag]],[[wak]],[[pwak]],[[encode]], [[decode]], [[diffuse]],[[kern]], [[dist]]
 - DistClassifiers
+
 - DictEncoders
 - Ablations
 
