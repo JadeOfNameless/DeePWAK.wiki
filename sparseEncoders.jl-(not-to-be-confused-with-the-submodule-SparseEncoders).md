@@ -27,10 +27,9 @@ contains:
 - - exports structs: [[SparseEncoder]], [[AutoEncoder]], [[SAE]], [[DistEnc]], [[SparseClassifier]], [[PSAE]], ~~[[SparseDict]]~~
 - - exports funs: [[encode]], [[decode]], [[diffuse]], [[cluster]], [[centroid]], [[partition]], [[encodepred]], [[euclidean]], [[inveucl]], [[cossim]], [[sindiff]],[[maskI]],[[invsum]],[[zerodiag]],[[wak]],[[pwak]],[[encode]], [[decode]], [[diffuse]],[[kern]], [[dist]]
 - DictEncoders
-- - imports:
-- - exports structs:
-- - exports funs: 
+- - imports: SparseClassifiers, DistEncoders
+- - exports structs: [[SparseDict]], [[DictEnc]]
+- - exports funs: [[cluster]], [[dict]], [[encode]], [[diffuse]], [[centroid]], [[decode]]
 - Ablations
-- - imports:
-- - exports structs:
-- - exports funs: 
+
+- - exports funs: [[zeroabl]],[[meanabl]]
