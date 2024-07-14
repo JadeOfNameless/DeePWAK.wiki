@@ -1,5 +1,5 @@
 sparseEncoders.jl
-contains: 
+contains the submodules: 
 - SparseEncoders
 - - imports: Flux, Functors
 - - exports structs: [[SparseEncoder]], [[Autoencoder]], [[SAE]]
