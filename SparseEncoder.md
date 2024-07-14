@@ -1,4 +1,4 @@
-SparseEncoder is an abstract type that includes any concrete type M on which c = [[encode]](M, x) and [[decode]](M, c) are defined for some x.
+SparseEncoder is an abstract type that includes any concrete type $M$ on which $c = $[[encode]]$(M, x)$ and [[decode]]$(M, c)$ are defined for some $x$.
 
 [[decode]](M, [[encode]](M, x)) should return an estimator of x
 
