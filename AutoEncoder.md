@@ -17,5 +17,6 @@ end
 
 function (M::Autoencoder)(x)
     return decode(M,encode(M,x))
-end```
+end
+```
 
