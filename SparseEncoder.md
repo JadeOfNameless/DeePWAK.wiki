@@ -2,7 +2,7 @@
 
 [[decode]]$(M, $[[encode]]$(M, x))$ should return an estimator of $x$
 
-~~at least for $M$ to be a *good* SparseEncoder~~
+~~at least for $M$ to be a *good* `SparseEncoder`~~
 
 presumably it should also be sparse. ~~like, morally speaking. nothing in the code actually requires this~~
 ***
