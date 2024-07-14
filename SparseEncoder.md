@@ -4,4 +4,10 @@ SparseEncoder is an abstract type that includes any concrete type M on which c =
 
 ~~at least for M to be a *good* SparseEncoder~~
 
-presumably it should also be sparse ~~like, morally speaking. nothing in the code actually requires this~~
+presumably it should also be sparse. ~~like, morally speaking. nothing in the code actually requires this~~
+
+
+***
+reminder text goes here (eg link to relevant math, explanation of motivations for design)
+***
+#todo: add list of concrete types which are SparseEncoders
